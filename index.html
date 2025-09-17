@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jakarta Multimedia University</title>
+    <link rel="stylesheet" href="pc_css/pcstyle.css" media="screen and (min-width: 769px)">
+    <link rel="stylesheet" href="sp_css/spstyle.css" media="screen and (max-width: 768px)">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="images/LOGOTP_white.png" alt="Jakarta Multimedia University">
+        </a>
+    </div>
+
+    <!-- Hamburger Button -->
+    <div id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Programs</a>
+        <a href="#">News & Events</a>
+        <a href="#">About</a>
+        <a href="#registration" class="btn-register">Registration</a>
+    </nav>
+</header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>The best multimedia university in Indonesia!</h1>
+    </section>
+
+<!-- Our Programs -->
+<section class="programs">
+    <h2>Our Programs</h2>
+    <div class="program-list">
+        <div class="program-item">
+            <img src="images/video_editor.png" alt="Video Editor">
+            <h3>Video Editor</h3>
+            <p>This video editor program is our campus' flagship program.</p>
+        </div>
+        <div class="program-item">
+            <img src="images/graphic_design.png" alt="Graphic Design">
+            <h3>Graphic Design</h3>
+            <p>If you want to learn how to be the best graphic designer, then you have chosen the right university!</p>
+        </div>
+        <div class="program-item">
+            <img src="images/animator.png" alt="Animator">
+            <h3>Animator</h3>
+            <p>Learn the skills to become a great animator at this college!</p>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose -->
+<section class="why-choose">
+    <div class="why-choose-content">
+        <h2>Why Choose Jakarta Multimedia University?</h2>
+        <p>Because Jakarta Multimedia University is the best campus in Indonesia for studying multimedia sciences!</p>
+        <div class="btn-wrapper">
+        <a href="#" class="btn-more">MORE</a>
+</div>
+    </div>
+</section>
+
+<!-- News & Events -->
+<section class="news-events">
+    <h2>News & Events</h2>
+    <div class="news-list">
+        <div class="news-item">
+            <img src="images/event1.png" alt="Multimedia Fest">
+            <h3>Multimedia Fest'25</h3>
+            <p>Multimedia festival event held last July</p>
+        </div>
+        <div class="news-item">
+            <img src="images/event2.png" alt="Multimedia Workshop">
+            <h3>Multimedia Workshop</h3>
+            <p>Multimedia training for the general public on campus</p>
+        </div>
+        <div class="news-item">
+            <img src="images/event3.png" alt="Multimedia Gathering">
+            <h3>Multimedia Gathering</h3>
+            <p>The graduating class held a reunion to catch up with each other</p>
+        </div>
+        <div class="news-item">
+            <img src="images/event4.png" alt="Faculty Meetings">
+            <h3>Regular Faculty Meetings</h3>
+            <p>Regular meetings held by the campus for evaluation</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact & Register -->
+<section class="contact-register">
+    <div class="contact-info">
+        <p>For more information, please contact this number:</p>
+        <p class="phone"><img src="images/telepon.png" alt="Phone Icon">
+            0812-8766-1122</p>
+    </div>
+    <div class="register-btn">
+        <p>Make your registration here!</p>
+        <a href="#registration" class="btn-register2">Registration</a>
+    </div>
+</section>
+
+<!-- Registration Form -->
+<section id="registration" class="registration-form">
+    <h2>Registration Form</h2>
+    <form>
+        <label>Name</label>
+        <input type="text" name="name" placeholder="Name">
+
+        <label>Gender</label>
+        <select name="gender">
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label>Address</label>
+        <input type="text" name="address" placeholder="Please enter your address here">
+
+        <label>Mobile Number</label>
+        <input type="text" name="mobile" placeholder="Example: 01234567890">
+
+        <label>Preferred Date & Time</label>
+        <input type="date" name="date">
+        <input type="time" name="time">
+
+        <label>Other</label>
+        <textarea name="other" placeholder="Please write your questions here!"></textarea>
+
+        <button type="submit" class="btn-register-now">Register Now!</button>
+    </form>
+</section>
+
+<!-- Our Social Media -->
+<section class="social-media">
+    <h3>Our Social Media:</h3>
+    <div class="social-icons">
+        <a href="https://facebook.com" target="_self"><img src="images/facebook_icon.png" alt="Facebook"></a>
+        <a href="https://instagram.com" target="_self"><img src="images/instagram_icon.png" alt="Instagram"></a>
+        <a href="https://x.com" target="_self"><img src="images/twitter_icon.png" alt="Twitter"></a>
+    </div>
+</section>
+
+    <!-- Footer -->
+<footer>
+    <div class="footer-nav">
+        <a href="#">Home</a>
+        <a href="#">Programs</a>
+        <a href="#">News & Events</a>
+        <a href="#">About</a>
+    </div>
+    <div class="footer-copy">
+        <p>© 2025 Jakarta Multimedia University</p>
+    </div>
+</footer>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(function () {
+        $("#hamburger").on("click", function () {
+            $("body").toggleClass("open");
+        });
+    });
+</script>
+</body>
+</html>
